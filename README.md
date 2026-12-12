@@ -1,16 +1,13 @@
-## Hi there 👋
+# ¡Hola! Soy David 👋
 
-<!--
-**Davidckrac/Davidckrac** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudio 1.º de **Desarrollo de Aplicaciones Multiplataforma** (DAM). Me interesa el mundo de la tecnología, sobre todo la parte del mantenimiento: que los sistemas funcionen bien y se mantengan en buen estado. Cuando termine el ciclo me gustaría hacer una especialización, aunque todavía tengo que decidir cuál.
 
-Here are some ideas to get you started:
+## Qué estoy aprendiendo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Java
+- HTML y CSS
+- Git y GitHub
+
+## Mi portfolio
+
+👉 [Visita mi portfolio](https://davidckrac.github.io/portfolio/)
